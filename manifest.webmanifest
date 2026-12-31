@@ -1,12 +1,12 @@
 {
- "name": "Fast Food Deals",
- "short_name": "Fast Food De",
+ "name": "BiteDeals",
+ "short_name": "BiteDeals",
  "description": "Current nationwide U.S. fast-food deals from official restaurant websites.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#faf7f2",
- "theme_color": "#c8102e",
+ "background_color": "#fdbd36",
+ "theme_color": "#fdbd36",
  "icons": [
   {
    "src": "icon-192.png",
