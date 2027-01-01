@@ -1,7 +1,7 @@
 {
  "title": "BiteDeals",
- "updated": "2026-12-30T20:00",
- "updated_display": "December 30, 2026",
+ "updated": "2026-12-31T20:17",
+ "updated_display": "December 31, 2026",
  "restaurants_checked": [
   "McDonald's",
   "Taco Bell",
@@ -524,6 +524,26 @@
    "reported": false
   },
   {
+   "id": "75762d6781",
+   "days": [],
+   "first_seen": "2026-12-31",
+   "restaurant": "Buffalo Wild Wings",
+   "title": "BOGO Free Boneless Wings",
+   "summary": "Buy one, get one FREE boneless wings every Thursday at B-Dubs. Available when you order in the app or online.",
+   "offer_type": "BOGO",
+   "great_value": true,
+   "price": null,
+   "valid_from": null,
+   "valid_through": null,
+   "status": "Active",
+   "requires_app": true,
+   "requires_rewards": false,
+   "requires_purchase": false,
+   "promo_code": null,
+   "source_url": "https://www.buffalowildwings.com/",
+   "reported": false
+  },
+  {
    "id": "7a7b182d66",
    "days": [
     4
@@ -915,26 +935,6 @@
    "reported": false
   },
   {
-   "id": "2db77ff4a8",
-   "days": [],
-   "first_seen": "2026-12-30",
-   "restaurant": "Buffalo Wild Wings",
-   "title": "20 Bone-in Bundle",
-   "summary": "20 bone-in wings + Large Fries + 4 dips all for $21.99. Available when you order in the app or online. Prices vary by location.",
-   "offer_type": "Price Point",
-   "great_value": false,
-   "price": "$21.99",
-   "valid_from": null,
-   "valid_through": null,
-   "status": "Active",
-   "requires_app": true,
-   "requires_rewards": false,
-   "requires_purchase": true,
-   "promo_code": null,
-   "source_url": "https://www.buffalowildwings.com/",
-   "reported": false
-  },
-  {
    "id": "56c68b3904",
    "days": [
     1
@@ -1097,22 +1097,22 @@
    "reported": false
   },
   {
-   "id": "d705adb851",
+   "id": "84daa26500",
    "days": [],
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-14",
    "restaurant": "Little Caesars",
-   "title": "$5 Off Your Order of $30 or More",
-   "summary": "$5 off your order of $30 or more. Use code 5OFF30 at checkout.",
-   "offer_type": "Dollar Off",
+   "title": "15% Off Your Order of $15 or More",
+   "summary": "15% off your order of $15 or more. Use code TOUCHDOWN at checkout.",
+   "offer_type": "Percent Off",
    "great_value": false,
-   "price": "$5",
+   "price": null,
    "valid_from": null,
    "valid_through": null,
    "status": "Active",
    "requires_app": false,
    "requires_rewards": false,
    "requires_purchase": false,
-   "promo_code": "5OFF30",
+   "promo_code": "TOUCHDOWN",
    "source_url": "https://littlecaesars.com/en-us/deals/",
    "reported": false
   },
