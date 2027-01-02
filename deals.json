@@ -1,7 +1,7 @@
 {
  "title": "BiteDeals",
- "updated": "2027-01-01T18:02",
- "updated_display": "January 1, 2027",
+ "updated": "2027-01-02T13:39",
+ "updated_display": "January 2, 2027",
  "restaurants_checked": [
   "McDonald's",
   "Taco Bell",
@@ -792,26 +792,6 @@
    "requires_purchase": false,
    "promo_code": null,
    "source_url": "https://www.mcdonalds.com/us/en-us/deals.html",
-   "reported": false
-  },
-  {
-   "id": "42b59cb32a",
-   "days": [],
-   "first_seen": "2026-12-14",
-   "restaurant": "Krispy Kreme",
-   "title": "$5 bonus eGift​ when you Buy $25 in eGift cards",
-   "summary": "Now thru 12/31, purchase $25 in eGift cards and receive a $5 Bonus eGift card.",
-   "offer_type": "Other",
-   "great_value": false,
-   "price": null,
-   "valid_from": null,
-   "valid_through": "2027-12-31",
-   "status": "Active",
-   "requires_app": false,
-   "requires_rewards": false,
-   "requires_purchase": true,
-   "promo_code": null,
-   "source_url": "https://www.krispykreme.com/deals",
    "reported": false
   },
   {
